@@ -23,6 +23,7 @@ jobs:
               if [[ "$HEAD" =~ ^feature/.* ]] || \
                  [[ "$HEAD" =~ ^bugfix/.* ]] || \
                  [[ "$HEAD" =~ ^hotfix/.* ]] || \
+                 [[ "$HEAD" =~ ^fix/.* ]] || \
                  [[ "$HEAD" =~ ^release/.* ]]; then
                 exit 0
               fi
@@ -46,6 +47,7 @@ jobs:
               if [[ "$HEAD" =~ ^feature/.* ]] || \
                  [[ "$HEAD" =~ ^bugfix/.* ]] || \
                  [[ "$HEAD" =~ ^hotfix/.* ]] || \
+                 [[ "$HEAD" =~ ^fix/.* ]] || \
                  [[ "$HEAD" =~ ^release/.* ]] || \
                  [[ "$HEAD" == "main" ]]; then
                 exit 0
